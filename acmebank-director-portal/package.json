@@ -1,0 +1,18 @@
+{
+  "name": "securehealth-doctor-portal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "NODE_TLS_REJECT_UNAUTHORIZED=0 next dev -p 4000",
+    "build": "next build",
+    "start": "next start -p 4000"
+  },
+  "dependencies": {
+    "@auth0/nextjs-auth0": "^3.5.0",
+    "next": "^14.x.x",
+    "openai": "^6.34.0",
+    "react": "^18.x.x",
+    "react-dom": "^18.x.x"
+  }
+}

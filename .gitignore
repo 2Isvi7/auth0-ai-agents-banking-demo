@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds
+dist/
+dist-ssr/
+build/
+.next/
+out/
+
+# Environment — NUNCA comitear
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+*.local
+
+# Python (por el script del pptx)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Artefactos de la demo
+DEMO_INSTRUCTIONS
+.git.backup/
