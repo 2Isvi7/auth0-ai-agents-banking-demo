@@ -51,3 +51,15 @@ venv/
 # Artefactos de la demo
 DEMO_INSTRUCTIONS
 .git.backup/
+
+# --- archive additions ---
+.env*
+!.env.example
+*.pem
+*.key
+*.mp4
+*.m4a
+*.wav
+.demo-tools/
+.claude/
+.git.backup/
